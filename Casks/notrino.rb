@@ -1,6 +1,6 @@
 cask "notrino" do
-  version "0.1.0"
-  sha256 "bd3e22b7b93ad16ca5407dd2ea35a2d2c82dd5a343d2feef94314f3a07522fbe"
+  version "0.1.1"
+  sha256 "6fd22380fe076b5f9c52c2bdc48cbf6b5652b9c65609bef76a201827372ae2f4"
 
   url "https://github.com/glarue/notrino/releases/download/v#{version}/Notrino-#{version}.dmg"
   name "Nōtrino"
